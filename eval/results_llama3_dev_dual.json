@@ -1,0 +1,332 @@
+[
+  {
+    "id": "d01",
+    "split": "dev",
+    "question": "Is dental treatment covered?",
+    "gold_verdict": "Conditional",
+    "gold_pages": [
+      34,
+      21
+    ],
+    "hit_pages": [
+      1,
+      21,
+      22,
+      28,
+      34,
+      35,
+      49
+    ],
+    "context_pages": [
+      1,
+      21,
+      22,
+      28,
+      34,
+      35,
+      49
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "pred_verdict": "Conditional",
+    "verdict_ok": true,
+    "direction_ok": true,
+    "grounded": true,
+    "retried": false,
+    "evidence_ok": true,
+    "strict_ok": true,
+    "quote": "All dental treatments other than due to accidents and cancers.",
+    "quote_pages": [
+      34
+    ],
+    "explanation": "Dental treatment is covered only for non-cosmetic procedures and only if due to accidents or cancers. Cosmetic dental procedures are excluded.",
+    "issues": [],
+    "seconds": 8.7
+  },
+  {
+    "id": "d02",
+    "split": "dev",
+    "question": "waiting period for pre-existing diseases",
+    "gold_verdict": "Information",
+    "gold_pages": [
+      31
+    ],
+    "hit_pages": [
+      18,
+      31,
+      32,
+      34,
+      35
+    ],
+    "context_pages": [
+      18,
+      31,
+      32,
+      34,
+      35
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "pred_verdict": "Information",
+    "verdict_ok": true,
+    "direction_ok": true,
+    "grounded": true,
+    "retried": false,
+    "evidence_ok": true,
+    "strict_ok": true,
+    "quote": "Expenses related to the treatment of a Pre-existing Disease (PED) and its direct complications shall be excluded until the expiry of 36 months of continuous coverage after the date of inception of the first Policy.",
+    "quote_pages": [
+      31
+    ],
+    "explanation": "The excerpt directly states the waiting period for pre-existing diseases, which is 36 months.",
+    "issues": [],
+    "seconds": 7.0
+  },
+  {
+    "id": "d03",
+    "split": "dev",
+    "question": "how long is the free look period",
+    "gold_verdict": "Information",
+    "gold_pages": [
+      35
+    ],
+    "hit_pages": [
+      12,
+      31,
+      32,
+      35,
+      36
+    ],
+    "context_pages": [
+      12,
+      31,
+      32,
+      35,
+      36
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "pred_verdict": "Information",
+    "verdict_ok": true,
+    "direction_ok": true,
+    "grounded": true,
+    "retried": false,
+    "evidence_ok": true,
+    "strict_ok": true,
+    "quote": "The Free Look Period shall be applicable on individual health insurance Free look is a 30 policies and not on renewals. days period during which The insured person shall be allowed free look period of thirty days from you can return date of receipt of the policy document to review the terms and back your conditions of the policy.",
+    "quote_pages": [
+      35
+    ],
+    "explanation": "The free look period is explicitly stated as 30 days.",
+    "issues": [],
+    "seconds": 6.7
+  },
+  {
+    "id": "d04",
+    "split": "dev",
+    "question": "documents needed to submit a claim",
+    "gold_verdict": "Information",
+    "gold_pages": [
+      42,
+      43
+    ],
+    "hit_pages": [
+      40,
+      42,
+      43,
+      63
+    ],
+    "context_pages": [
+      40,
+      42,
+      43,
+      63
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "pred_verdict": "Information",
+    "verdict_ok": true,
+    "direction_ok": true,
+    "grounded": true,
+    "retried": false,
+    "evidence_ok": true,
+    "strict_ok": true,
+    "quote": "You MUST submit all claim related documents for expenses within the Deductible amount (if applicable).",
+    "quote_pages": [
+      43
+    ],
+    "explanation": "The excerpts provide a detailed list of documents required to submit a claim, including hospital/medical records, original discharge summary, and payment receipt.",
+    "issues": [],
+    "seconds": 7.0
+  },
+  {
+    "id": "d05",
+    "split": "dev",
+    "question": "Is air ambulance covered?",
+    "gold_verdict": "Conditional",
+    "gold_pages": [
+      6,
+      31
+    ],
+    "hit_pages": [
+      6,
+      28,
+      31,
+      47,
+      48
+    ],
+    "context_pages": [
+      6,
+      28,
+      31,
+      47,
+      48
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "pred_verdict": "Conditional",
+    "verdict_ok": true,
+    "direction_ok": true,
+    "grounded": true,
+    "retried": false,
+    "evidence_ok": true,
+    "strict_ok": true,
+    "quote": "Only in case of Emergency per hospitalization.",
+    "quote_pages": [
+      6
+    ],
+    "explanation": "Air ambulance is covered, but only if opted for and the claim for expenses during hospitalization is paid by the insurance provider. Additionally, it must be used in an emergency and only in case of hospitalization.",
+    "issues": [],
+    "seconds": 6.3
+  },
+  {
+    "id": "d06",
+    "split": "dev",
+    "question": "What is the claim settlement ratio of the company?",
+    "gold_verdict": "Not addressed",
+    "gold_pages": [],
+    "hit_pages": [
+      39,
+      40,
+      41
+    ],
+    "context_pages": [
+      39,
+      40,
+      41
+    ],
+    "retrieval_hit": null,
+    "context_hit": null,
+    "clause_hit": null,
+    "clause_context_hit": null,
+    "pred_verdict": "Not addressed",
+    "verdict_ok": true,
+    "direction_ok": true,
+    "grounded": true,
+    "retried": false,
+    "evidence_ok": null,
+    "strict_ok": true,
+    "quote": "",
+    "quote_pages": [],
+    "explanation": "The question asks for the claim settlement ratio, which is not mentioned in the provided excerpts.",
+    "issues": [],
+    "seconds": 4.8
+  },
+  {
+    "id": "d07",
+    "split": "dev",
+    "question": "Will they pay if I'm hospitalized after a car accident?",
+    "gold_verdict": "Covered",
+    "gold_pages": [
+      6,
+      32
+    ],
+    "hit_pages": [
+      6,
+      7,
+      14,
+      25,
+      27
+    ],
+    "context_pages": [
+      6,
+      7,
+      14,
+      25,
+      27
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "pred_verdict": "Covered",
+    "verdict_ok": true,
+    "direction_ok": true,
+    "grounded": true,
+    "retried": false,
+    "evidence_ok": false,
+    "strict_ok": false,
+    "quote": "We will pay a fixed amount, if you are hospitalized continuously for more than 10 days",
+    "quote_pages": [
+      27
+    ],
+    "explanation": "The excerpts suggest that the policy will pay for expenses related to hospitalization, including the Convalescence Benefit, Accident Care, and Expenses during Hospitalization. The policy also covers Accidental Death and Permanent Total Disability, which may be relevant in the context of a car accident.",
+    "issues": [],
+    "seconds": 12.2
+  },
+  {
+    "id": "d08",
+    "split": "dev",
+    "question": "is maternity covered?",
+    "gold_verdict": "Not covered",
+    "gold_pages": [
+      34,
+      21
+    ],
+    "hit_pages": [
+      21,
+      31,
+      32,
+      34,
+      47,
+      48
+    ],
+    "context_pages": [
+      21,
+      31,
+      32,
+      33,
+      34,
+      47,
+      48
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "pred_verdict": "Conditional",
+    "verdict_ok": false,
+    "direction_ok": false,
+    "grounded": true,
+    "retried": false,
+    "evidence_ok": true,
+    "strict_ok": false,
+    "quote": "We will not pay for specialist consultation for Maternity and OPD Procedures.",
+    "quote_pages": [
+      21
+    ],
+    "explanation": "Maternity is covered under the Wellconsult+ option, but only if opted. Additionally, there is an exclusion for medical treatment expenses traceable to childbirth (except ectopic pregnancy) in the standard exclusions.",
+    "issues": [],
+    "seconds": 6.8
+  }
+]

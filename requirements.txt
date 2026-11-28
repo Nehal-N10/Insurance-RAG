@@ -1,0 +1,8 @@
+unstructured[pdf]       # layout-aware PDF parsing (src/ingest.py)
+sentence-transformers   # BGE embeddings (src/indexing.py)
+faiss-cpu               # dense vector search (src/indexing.py)
+rank-bm25               # keyword search (src/indexing.py)
+nltk                    # Porter stemmer for BM25 (src/indexing.py); no data download needed
+numpy
+ollama                  # Python client for the local language model (src/qa.py, src/tagging.py)
+streamlit               # web app (src/app.py)

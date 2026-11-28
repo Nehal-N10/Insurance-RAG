@@ -1,0 +1,422 @@
+[
+  {
+    "id": "d01",
+    "split": "dev",
+    "question": "Is dental treatment covered?",
+    "gold_verdict": "Conditional",
+    "gold_pages": [
+      34,
+      21
+    ],
+    "note": "5.2.4 excludes all dental except due to accidents and cancers; optional Wellconsult+ (4.30) lists non-cosmetic dental, exclusions still apply.",
+    "evidence": [
+      "dental treatments other than",
+      "Dental Procedures"
+    ]
+  },
+  {
+    "id": "d02",
+    "split": "dev",
+    "question": "waiting period for pre-existing diseases",
+    "gold_verdict": "Information",
+    "gold_pages": [
+      31
+    ],
+    "note": "5.1.1: 36 months of continuous coverage.",
+    "evidence": [
+      "direct complications"
+    ]
+  },
+  {
+    "id": "d03",
+    "split": "dev",
+    "question": "how long is the free look period",
+    "gold_verdict": "Information",
+    "gold_pages": [
+      35
+    ],
+    "note": "6.1.1: thirty days from receipt of the policy document.",
+    "evidence": [
+      "allowed free look period"
+    ]
+  },
+  {
+    "id": "d04",
+    "split": "dev",
+    "question": "documents needed to submit a claim",
+    "gold_verdict": "Information",
+    "gold_pages": [
+      42,
+      43
+    ],
+    "note": "Claim document list (p.42) and submission rule (p.43).",
+    "evidence": [
+      "Original Final Hospital bill",
+      "claim related documents"
+    ]
+  },
+  {
+    "id": "d05",
+    "split": "dev",
+    "question": "Is air ambulance covered?",
+    "gold_verdict": "Conditional",
+    "gold_pages": [
+      6,
+      31
+    ],
+    "note": "4.1.2 only in emergency and only if the hospitalization claim is paid; 4.55 Air Ambulance+ is optional.",
+    "evidence": [
+      "Only in case of Emergency per hospitalization",
+      "registered air ambulance provider"
+    ]
+  },
+  {
+    "id": "d06",
+    "split": "dev",
+    "question": "What is the claim settlement ratio of the company?",
+    "gold_verdict": "Not addressed",
+    "gold_pages": [],
+    "note": "Not in the policy wording.",
+    "evidence": []
+  },
+  {
+    "id": "d07",
+    "split": "dev",
+    "question": "Will they pay if I'm hospitalized after a car accident?",
+    "gold_verdict": "Covered",
+    "gold_pages": [
+      6,
+      32
+    ],
+    "note": "4.2.1 pays treatment expenses; 5.1.3 keeps accident claims covered from day 1.",
+    "evidence": [
+      "We will pay the expenses incurred",
+      "arising due to an Accident"
+    ]
+  },
+  {
+    "id": "d08",
+    "split": "dev",
+    "question": "is maternity covered?",
+    "gold_verdict": "Not covered",
+    "gold_pages": [
+      34,
+      21
+    ],
+    "note": "5.1.16 excludes childbirth/maternity expenses; Wellconsult+ also excludes maternity consultation.",
+    "evidence": [
+      "Excl18",
+      "consultation for Maternity"
+    ]
+  },
+  {
+    "id": "t01",
+    "split": "test",
+    "question": "Does the policy pay for treatment of alcohol addiction?",
+    "gold_verdict": "Not covered",
+    "gold_pages": [
+      33
+    ],
+    "note": "5.1.11 (Excl12).",
+    "evidence": [
+      "alcoholism"
+    ]
+  },
+  {
+    "id": "t02",
+    "split": "test",
+    "question": "I'm a professional rock climber. Will an injury from climbing be reimbursed?",
+    "gold_verdict": "Not covered",
+    "gold_pages": [
+      33
+    ],
+    "note": "5.1.8: professional hazardous or adventure sports.",
+    "evidence": [
+      "rock climbing"
+    ]
+  },
+  {
+    "id": "t03",
+    "split": "test",
+    "question": "is a stay at a nature cure clinic or spa covered",
+    "gold_verdict": "Not covered",
+    "gold_pages": [
+      33
+    ],
+    "note": "5.1.12 (Excl13).",
+    "evidence": [
+      "nature cure"
+    ]
+  },
+  {
+    "id": "t04",
+    "split": "test",
+    "question": "Will they pay if I'm admitted just for an MRI and tests?",
+    "gold_verdict": "Not covered",
+    "gold_pages": [
+      6,
+      32
+    ],
+    "note": "4.2.1 note and 5.1.4: admission only for investigations is not paid.",
+    "evidence": [
+      "only investigations",
+      "diagnostics and evaluation"
+    ]
+  },
+  {
+    "id": "t05",
+    "split": "test",
+    "question": "Are BP monitors and pulse oximeters for home use covered?",
+    "gold_verdict": "Not covered",
+    "gold_pages": [
+      7
+    ],
+    "note": "4.4 note: ambulatory devices used at home are not paid.",
+    "evidence": [
+      "BP monitors"
+    ]
+  },
+  {
+    "id": "t06",
+    "split": "test",
+    "question": "Is life support for a brain dead patient covered?",
+    "gold_verdict": "Not covered",
+    "gold_pages": [
+      35
+    ],
+    "note": "5.2.7 artificial life maintenance.",
+    "evidence": [
+      "brain dead"
+    ]
+  },
+  {
+    "id": "t07",
+    "split": "test",
+    "question": "Is gestational surrogacy covered?",
+    "gold_verdict": "Not covered",
+    "gold_pages": [
+      34
+    ],
+    "note": "5.1.15 (Excl17) sterility and infertility.",
+    "evidence": [
+      "Gestational Surrogacy"
+    ]
+  },
+  {
+    "id": "t08",
+    "split": "test",
+    "question": "Is cataract surgery covered in the first year?",
+    "gold_verdict": "Conditional",
+    "gold_pages": [
+      31,
+      32
+    ],
+    "note": "5.1.2: cataract is a specified disease with a 24-month waiting period (accident and cancer exceptions).",
+    "evidence": [
+      "glaucoma and retinal detachment",
+      "Specified disease/procedure waiting period"
+    ]
+  },
+  {
+    "id": "t09",
+    "split": "test",
+    "question": "Are illnesses covered in the first 30 days after buying the policy?",
+    "gold_verdict": "Conditional",
+    "gold_pages": [
+      32
+    ],
+    "note": "5.1.3: excluded in first 30 days except accidents; not applicable after 12 months of continuous cover.",
+    "evidence": [
+      "30-day waiting period",
+      "within 30 days from the first Policy commencement"
+    ]
+  },
+  {
+    "id": "t10",
+    "split": "test",
+    "question": "Is cosmetic surgery covered?",
+    "gold_verdict": "Conditional",
+    "gold_pages": [
+      33
+    ],
+    "note": "5.1.7: excluded unless reconstruction after accident, burns or cancer, or medically necessary and certified.",
+    "evidence": [
+      "cosmetic or plastic surgery"
+    ]
+  },
+  {
+    "id": "t11",
+    "split": "test",
+    "question": "Does the policy cover weight loss surgery for obesity?",
+    "gold_verdict": "Conditional",
+    "gold_pages": [
+      33
+    ],
+    "note": "5.1.6: only if doctor-advised, age 18+, BMI thresholds met.",
+    "evidence": [
+      "Obesity/ Weight Control",
+      "Body Mass Index"
+    ]
+  },
+  {
+    "id": "t12",
+    "split": "test",
+    "question": "Is treatment at home covered instead of the hospital?",
+    "gold_verdict": "Conditional",
+    "gold_pages": [
+      7
+    ],
+    "note": "4.4: needs doctor advice, daily monitoring and a signed chart.",
+    "evidence": [
+      "Home Care Treatment means"
+    ]
+  },
+  {
+    "id": "t13",
+    "split": "test",
+    "question": "Does the policy cover robotic surgery?",
+    "gold_verdict": "Covered",
+    "gold_pages": [
+      6
+    ],
+    "note": "4.2.2 modern treatments list includes robotic surgeries, up to the plan's limit.",
+    "evidence": [
+      "Robotic"
+    ]
+  },
+  {
+    "id": "t14",
+    "split": "test",
+    "question": "Is road ambulance covered?",
+    "gold_verdict": "Covered",
+    "gold_pages": [
+      6
+    ],
+    "note": "4.1.1 road ambulance up to the limit.",
+    "evidence": [
+      "Road Ambulance"
+    ]
+  },
+  {
+    "id": "t15",
+    "split": "test",
+    "question": "Does the policy pay the donor's expenses if I need an organ transplant?",
+    "gold_verdict": "Covered",
+    "gold_pages": [
+      7
+    ],
+    "note": "4.5 donor hospitalization expenses, when your claim is paid.",
+    "evidence": [
+      "donor for harvesting the organ",
+      "harvesting the organ"
+    ]
+  },
+  {
+    "id": "t16",
+    "split": "test",
+    "question": "Is AYUSH treatment covered?",
+    "gold_verdict": "Covered",
+    "gold_pages": [
+      1,
+      6
+    ],
+    "note": "Preamble covers Allopathic and AYUSH in India; 4.2.1 sets the AYUSH admission minimum.",
+    "evidence": [
+      "Allopathic and AYUSH"
+    ]
+  },
+  {
+    "id": "t17",
+    "split": "test",
+    "question": "What is the pre-hospitalization period?",
+    "gold_verdict": "Information",
+    "gold_pages": [
+      7
+    ],
+    "note": "4.3: 60 days before admission (180 days after discharge).",
+    "evidence": [
+      "60 days before"
+    ]
+  },
+  {
+    "id": "t18",
+    "split": "test",
+    "question": "How long is the grace period for renewal?",
+    "gold_verdict": "Information",
+    "gold_pages": [
+      36
+    ],
+    "note": "6.1.3(b): 30 days.",
+    "evidence": [
+      "Grace Period of 30 days"
+    ]
+  },
+  {
+    "id": "t19",
+    "split": "test",
+    "question": "How much notice do I need to give to cancel my policy?",
+    "gold_verdict": "Information",
+    "gold_pages": [
+      35
+    ],
+    "note": "6.1.2: 7 days' written notice.",
+    "evidence": [
+      "7 days’ notice",
+      "7 days' notice"
+    ]
+  },
+  {
+    "id": "t20",
+    "split": "test",
+    "question": "Can I choose co-payment and the annual deductible together?",
+    "gold_verdict": "Information",
+    "gold_pages": [
+      17,
+      18
+    ],
+    "note": "4.18/4.19 notes: they cannot be opted together.",
+    "evidence": [
+      "Annual Aggregate Deductible cannot be opted together"
+    ]
+  },
+  {
+    "id": "t21",
+    "split": "test",
+    "question": "Which variants can opt for Modern Treatments+?",
+    "gold_verdict": "Information",
+    "gold_pages": [
+      31
+    ],
+    "note": "4.54: Classic and Select variants only.",
+    "evidence": [
+      "Classic & Select"
+    ]
+  },
+  {
+    "id": "t22",
+    "split": "test",
+    "question": "What is the insurer's solvency ratio?",
+    "gold_verdict": "Not addressed",
+    "gold_pages": [],
+    "note": "Not in the policy wording.",
+    "evidence": []
+  },
+  {
+    "id": "t23",
+    "split": "test",
+    "question": "Which hospitals in Pune are on the cashless network?",
+    "gold_verdict": "Not addressed",
+    "gold_pages": [],
+    "note": "Policy only points to a network list on the website.",
+    "evidence": []
+  },
+  {
+    "id": "t24",
+    "split": "test",
+    "question": "What was the company's profit last year?",
+    "gold_verdict": "Not addressed",
+    "gold_pages": [],
+    "note": "Not in the policy wording.",
+    "evidence": []
+  }
+]

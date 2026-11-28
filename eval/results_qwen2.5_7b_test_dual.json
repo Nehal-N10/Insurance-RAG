@@ -1,0 +1,996 @@
+[
+  {
+    "id": "t01",
+    "split": "test",
+    "question": "Does the policy pay for treatment of alcohol addiction?",
+    "gold_verdict": "Not covered",
+    "gold_pages": [
+      33
+    ],
+    "hit_pages": [
+      7,
+      14,
+      28,
+      33,
+      45
+    ],
+    "context_pages": [
+      7,
+      14,
+      28,
+      33,
+      45
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "pred_verdict": "Not covered",
+    "verdict_ok": true,
+    "direction_ok": true,
+    "grounded": true,
+    "retried": false,
+    "evidence_ok": true,
+    "strict_ok": true,
+    "quote": "Treatment for, alcoholism, drug or substance abuse or any addictive condition and consequences thereof.",
+    "quote_pages": [
+      33
+    ],
+    "explanation": "The policy explicitly excludes expenses for treatment related to alcoholism.",
+    "issues": [],
+    "seconds": 7.9
+  },
+  {
+    "id": "t02",
+    "split": "test",
+    "question": "I'm a professional rock climber. Will an injury from climbing be reimbursed?",
+    "gold_verdict": "Not covered",
+    "gold_pages": [
+      33
+    ],
+    "hit_pages": [
+      16,
+      17,
+      33,
+      68
+    ],
+    "context_pages": [
+      16,
+      17,
+      33,
+      68
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "pred_verdict": "Not covered",
+    "verdict_ok": true,
+    "direction_ok": true,
+    "grounded": true,
+    "retried": false,
+    "evidence_ok": true,
+    "strict_ok": true,
+    "quote": "Expenses related to any treatment necessitated due to participation as a professional in hazardous or adventure sports, including but not limited to, para-jumping, rock climbing, mountaineering, rafting, motor racing, horse racing or scuba diving, hand gliding, sky diving, deep-sea diving.",
+    "quote_pages": [
+      33
+    ],
+    "explanation": "The policy excludes expenses related to participation in hazardous or adventure sports, and rock climbing is listed as one of them.",
+    "issues": [],
+    "seconds": 6.2
+  },
+  {
+    "id": "t03",
+    "split": "test",
+    "question": "is a stay at a nature cure clinic or spa covered",
+    "gold_verdict": "Not covered",
+    "gold_pages": [
+      33
+    ],
+    "hit_pages": [
+      1,
+      6,
+      21,
+      22,
+      33,
+      34,
+      45
+    ],
+    "context_pages": [
+      1,
+      6,
+      21,
+      22,
+      33,
+      34,
+      45
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "pred_verdict": "Not covered",
+    "verdict_ok": true,
+    "direction_ok": true,
+    "grounded": true,
+    "retried": false,
+    "evidence_ok": true,
+    "strict_ok": true,
+    "quote": "Treatments received in heath hydros, nature cure clinics, spas or similar establishments or private beds registered as a nursing home attached to such establishments or where admission is arranged wholly or partly for domestic reasons.",
+    "quote_pages": [
+      33
+    ],
+    "explanation": "The policy explicitly excludes treatments received in health hydros, nature cure clinics, spas, or similar establishments.",
+    "issues": [],
+    "seconds": 6.5
+  },
+  {
+    "id": "t04",
+    "split": "test",
+    "question": "Will they pay if I'm admitted just for an MRI and tests?",
+    "gold_verdict": "Not covered",
+    "gold_pages": [
+      6,
+      32
+    ],
+    "hit_pages": [
+      6,
+      7,
+      17,
+      43,
+      55
+    ],
+    "context_pages": [
+      6,
+      7,
+      17,
+      43,
+      55
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "pred_verdict": "Not covered",
+    "verdict_ok": true,
+    "direction_ok": true,
+    "grounded": true,
+    "retried": false,
+    "evidence_ok": true,
+    "strict_ok": true,
+    "quote": "We will NOT pay, even if you were hospitalized, if there was no treatment and only investigations were done.",
+    "quote_pages": [
+      6
+    ],
+    "explanation": "The policy explicitly states that it will not pay for expenses if there was no treatment and only investigations were done, such as MRI, CT Scan, Endoscopy, Colonoscopy etc.",
+    "issues": [],
+    "seconds": 5.5
+  },
+  {
+    "id": "t05",
+    "split": "test",
+    "question": "Are BP monitors and pulse oximeters for home use covered?",
+    "gold_verdict": "Not covered",
+    "gold_pages": [
+      7
+    ],
+    "hit_pages": [
+      7,
+      25,
+      48,
+      49
+    ],
+    "context_pages": [
+      7,
+      25,
+      48,
+      49
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "pred_verdict": "Not covered",
+    "verdict_ok": true,
+    "direction_ok": true,
+    "grounded": true,
+    "retried": false,
+    "evidence_ok": true,
+    "strict_ok": true,
+    "quote": "We do NOT pay for any Medical & ambulatory devices used at home (like Pulse Oxymeter, BP monitors, Sugar monitors, automation device for peritoneal dialysis, CPAP, BiPAP, Crutches, wheel chair etc.)",
+    "quote_pages": [
+      7
+    ],
+    "explanation": "BP monitors and pulse oximeters are explicitly listed as expenses not covered for home use.",
+    "issues": [],
+    "seconds": 6.1
+  },
+  {
+    "id": "t06",
+    "split": "test",
+    "question": "Is life support for a brain dead patient covered?",
+    "gold_verdict": "Not covered",
+    "gold_pages": [
+      35
+    ],
+    "hit_pages": [
+      5,
+      28,
+      35,
+      63,
+      68
+    ],
+    "context_pages": [
+      5,
+      28,
+      35,
+      63,
+      68
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "pred_verdict": "Not covered",
+    "verdict_ok": true,
+    "direction_ok": true,
+    "grounded": true,
+    "retried": false,
+    "evidence_ok": true,
+    "strict_ok": true,
+    "quote": "Artificial life maintenance for the Insured Person who has been declared brain dead or in vegetative state.",
+    "quote_pages": [
+      35
+    ],
+    "explanation": "The policy explicitly excludes costs for artificial life maintenance for a brain dead patient.",
+    "issues": [],
+    "seconds": 5.2
+  },
+  {
+    "id": "t07",
+    "split": "test",
+    "question": "Is gestational surrogacy covered?",
+    "gold_verdict": "Not covered",
+    "gold_pages": [
+      34
+    ],
+    "hit_pages": [
+      21,
+      22,
+      24,
+      31,
+      32,
+      33,
+      34,
+      47
+    ],
+    "context_pages": [
+      21,
+      22,
+      24,
+      31,
+      32,
+      33,
+      34,
+      47
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "pred_verdict": "Not covered",
+    "verdict_ok": true,
+    "direction_ok": true,
+    "grounded": true,
+    "retried": false,
+    "evidence_ok": true,
+    "strict_ok": true,
+    "quote": "Expenses related to sterility and infertility. This includes: a. Any type of contraception, sterilization b. Assisted Reproduction services including artificial insemination and advanced reproductive technologies such as IVF, ZIFT, GIFT, ICSI",
+    "quote_pages": [
+      34
+    ],
+    "explanation": "Gestational surrogacy is explicitly excluded in the policy.",
+    "issues": [],
+    "seconds": 6.6
+  },
+  {
+    "id": "t08",
+    "split": "test",
+    "question": "Is cataract surgery covered in the first year?",
+    "gold_verdict": "Conditional",
+    "gold_pages": [
+      31,
+      32
+    ],
+    "hit_pages": [
+      21,
+      22,
+      24,
+      31,
+      32,
+      33
+    ],
+    "context_pages": [
+      21,
+      22,
+      24,
+      31,
+      32,
+      33
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "pred_verdict": "Not covered",
+    "verdict_ok": false,
+    "direction_ok": false,
+    "grounded": true,
+    "retried": false,
+    "evidence_ok": false,
+    "strict_ok": false,
+    "quote": "Any cosmetic Dental (like and not limited to Dentures- Removable (complete/partial), Fixed partial dentures, Invisible Aligners (Without retainers), Removable Retainers, Fixed Retainers, Essix retainer, Space maintainers) & Ophthalmological (like and not limited to cataract, eye surgery, biometry, laser, eyesight correction surgery) procedures are not covered.",
+    "quote_pages": [
+      21
+    ],
+    "explanation": "The policy explicitly excludes cataract surgery and any related expenses.",
+    "issues": [],
+    "seconds": 10.3
+  },
+  {
+    "id": "t09",
+    "split": "test",
+    "question": "Are illnesses covered in the first 30 days after buying the policy?",
+    "gold_verdict": "Conditional",
+    "gold_pages": [
+      32
+    ],
+    "hit_pages": [
+      25,
+      26,
+      27,
+      28,
+      31,
+      32
+    ],
+    "context_pages": [
+      25,
+      26,
+      27,
+      28,
+      31,
+      32
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "pred_verdict": "Conditional",
+    "verdict_ok": true,
+    "direction_ok": true,
+    "grounded": true,
+    "retried": false,
+    "evidence_ok": true,
+    "strict_ok": true,
+    "quote": "Expenses related to the treatment of any Illness within 30 days from the first Policy commencement date shall be excluded except claims arising due to an Accident, provided the same are covered.",
+    "quote_pages": [
+      32
+    ],
+    "explanation": "Illnesses are covered in the first 30 days after buying the policy only if they are not pre-existing and are not accidents. Otherwise, they are excluded.",
+    "issues": [],
+    "seconds": 7.9
+  },
+  {
+    "id": "t10",
+    "split": "test",
+    "question": "Is cosmetic surgery covered?",
+    "gold_verdict": "Conditional",
+    "gold_pages": [
+      33
+    ],
+    "hit_pages": [
+      21,
+      22,
+      24,
+      31,
+      32,
+      33
+    ],
+    "context_pages": [
+      21,
+      22,
+      24,
+      31,
+      32,
+      33
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "pred_verdict": "Not covered",
+    "verdict_ok": false,
+    "direction_ok": false,
+    "grounded": true,
+    "retried": false,
+    "evidence_ok": true,
+    "strict_ok": false,
+    "quote": "Expenses for cosmetic or plastic surgery or any treatment to change appearance unless for reconstruction following an Accident, Burn(s) or Cancer or as part of medically necessary treatment to remove a direct and immediate health risk to the insured.",
+    "quote_pages": [
+      33
+    ],
+    "explanation": "The policy explicitly excludes cosmetic surgery, including procedures to change appearance unless for reconstruction following an accident, burn, or cancer.",
+    "issues": [],
+    "seconds": 7.6
+  },
+  {
+    "id": "t11",
+    "split": "test",
+    "question": "Does the policy cover weight loss surgery for obesity?",
+    "gold_verdict": "Conditional",
+    "gold_pages": [
+      33
+    ],
+    "hit_pages": [
+      21,
+      22,
+      24,
+      32,
+      33,
+      60
+    ],
+    "context_pages": [
+      21,
+      22,
+      24,
+      32,
+      33,
+      60
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "pred_verdict": "Not covered",
+    "verdict_ok": false,
+    "direction_ok": false,
+    "grounded": true,
+    "retried": false,
+    "evidence_ok": true,
+    "strict_ok": false,
+    "quote": "Expenses for cosmetic or plastic surgery or any treatment to change appearance unless for reconstruction following an Accident, Burn(s) or Cancer or as part of medically necessary treatment to remove a direct and immediate health risk to the insured.",
+    "quote_pages": [
+      33
+    ],
+    "explanation": "The policy excludes surgery for obesity unless specific conditions are met, which are not present in this scenario.",
+    "issues": [],
+    "seconds": 7.2
+  },
+  {
+    "id": "t12",
+    "split": "test",
+    "question": "Is treatment at home covered instead of the hospital?",
+    "gold_verdict": "Conditional",
+    "gold_pages": [
+      7
+    ],
+    "hit_pages": [
+      2,
+      6,
+      7,
+      19,
+      25
+    ],
+    "context_pages": [
+      2,
+      6,
+      7,
+      19,
+      25
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "pred_verdict": "Covered",
+    "verdict_ok": false,
+    "direction_ok": true,
+    "grounded": true,
+    "retried": false,
+    "evidence_ok": true,
+    "strict_ok": false,
+    "quote": "Home Care Treatment means treatment availed by the insured person at home which in normal course would require care and treatment at a hospital but is actually taken at home",
+    "quote_pages": [
+      7
+    ],
+    "explanation": "The policy covers home care treatment under certain conditions, such as medical practitioner advice and continuous monitoring.",
+    "issues": [],
+    "seconds": 6.8
+  },
+  {
+    "id": "t13",
+    "split": "test",
+    "question": "Does the policy cover robotic surgery?",
+    "gold_verdict": "Covered",
+    "gold_pages": [
+      6
+    ],
+    "hit_pages": [
+      1,
+      21,
+      22,
+      24,
+      32,
+      33
+    ],
+    "context_pages": [
+      1,
+      21,
+      22,
+      24,
+      31,
+      32,
+      33
+    ],
+    "retrieval_hit": false,
+    "context_hit": false,
+    "clause_hit": false,
+    "clause_context_hit": false,
+    "pred_verdict": "Not addressed",
+    "verdict_ok": false,
+    "direction_ok": false,
+    "grounded": true,
+    "retried": false,
+    "evidence_ok": false,
+    "strict_ok": false,
+    "quote": "",
+    "quote_pages": [],
+    "explanation": "The excerpts do not mention robotic surgery, making it unclear if it is covered or excluded.",
+    "issues": [],
+    "seconds": 5.4
+  },
+  {
+    "id": "t14",
+    "split": "test",
+    "question": "Is road ambulance covered?",
+    "gold_verdict": "Covered",
+    "gold_pages": [
+      6
+    ],
+    "hit_pages": [
+      6,
+      28,
+      31,
+      48,
+      49
+    ],
+    "context_pages": [
+      6,
+      28,
+      31,
+      48,
+      49
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "pred_verdict": "Covered",
+    "verdict_ok": true,
+    "direction_ok": true,
+    "grounded": true,
+    "retried": false,
+    "evidence_ok": true,
+    "strict_ok": true,
+    "quote": "We will pay you up to the mentioned limit in your policy.",
+    "quote_pages": [
+      6
+    ],
+    "explanation": "The policy covers road ambulance expenses up to the mentioned limit.",
+    "issues": [],
+    "seconds": 3.9
+  },
+  {
+    "id": "t15",
+    "split": "test",
+    "question": "Does the policy pay the donor's expenses if I need an organ transplant?",
+    "gold_verdict": "Covered",
+    "gold_pages": [
+      7
+    ],
+    "hit_pages": [
+      7,
+      9,
+      17,
+      27,
+      46,
+      47
+    ],
+    "context_pages": [
+      7,
+      9,
+      17,
+      27,
+      46,
+      47
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "pred_verdict": "Covered",
+    "verdict_ok": true,
+    "direction_ok": true,
+    "grounded": true,
+    "retried": false,
+    "evidence_ok": true,
+    "strict_ok": true,
+    "quote": "If you ever undergo an organ transplant, we will pay the hospitalization expenses of the donor for harvesting the organ, ONLY when your Hospitalization claim is paid.",
+    "quote_pages": [
+      7
+    ],
+    "explanation": "The policy covers the donor's expenses for harvesting the organ if the recipient's hospitalization claim is paid.",
+    "issues": [],
+    "seconds": 5.3
+  },
+  {
+    "id": "t16",
+    "split": "test",
+    "question": "Is AYUSH treatment covered?",
+    "gold_verdict": "Covered",
+    "gold_pages": [
+      1,
+      6
+    ],
+    "hit_pages": [
+      1,
+      6,
+      31,
+      32
+    ],
+    "context_pages": [
+      1,
+      6,
+      31,
+      32
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "pred_verdict": "Covered",
+    "verdict_ok": true,
+    "direction_ok": true,
+    "grounded": true,
+    "retried": false,
+    "evidence_ok": true,
+    "strict_ok": true,
+    "quote": "This Policy covers Allopathic and AYUSH treatments taken in India ONLY.",
+    "quote_pages": [
+      1
+    ],
+    "explanation": "AYUSH treatment is covered in India, but specific conditions and exclusions apply.",
+    "issues": [],
+    "seconds": 6.1
+  },
+  {
+    "id": "t17",
+    "split": "test",
+    "question": "What is the pre-hospitalization period?",
+    "gold_verdict": "Information",
+    "gold_pages": [
+      7
+    ],
+    "hit_pages": [
+      4,
+      5,
+      7,
+      26
+    ],
+    "context_pages": [
+      4,
+      5,
+      7,
+      26
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "pred_verdict": "Information",
+    "verdict_ok": true,
+    "direction_ok": true,
+    "grounded": true,
+    "retried": false,
+    "evidence_ok": false,
+    "strict_ok": false,
+    "quote": "2.1.34. Pre-hospitalization Medical Expenses means medical expenses incurred during pre-defined number of days preceding the hospitalization of the Insured Person, provided that:",
+    "quote_pages": [
+      4
+    ],
+    "explanation": "The pre-hospitalization period is defined in the excerpt.",
+    "issues": [],
+    "seconds": 6.2
+  },
+  {
+    "id": "t18",
+    "split": "test",
+    "question": "How long is the grace period for renewal?",
+    "gold_verdict": "Information",
+    "gold_pages": [
+      36
+    ],
+    "hit_pages": [
+      12,
+      13,
+      36,
+      37,
+      42
+    ],
+    "context_pages": [
+      12,
+      13,
+      35,
+      36,
+      37,
+      38,
+      42
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "pred_verdict": "Information",
+    "verdict_ok": true,
+    "direction_ok": true,
+    "grounded": true,
+    "retried": false,
+    "evidence_ok": true,
+    "strict_ok": true,
+    "quote": "At the end of the policy period, the policy shall terminate and can be renewed within the Grace Period of 30 days (annual installment) to maintain continuity of benefits without break in policy.",
+    "quote_pages": [
+      36
+    ],
+    "explanation": "The grace period for renewal is 30 days (annual installment) as stated in the excerpt.",
+    "issues": [],
+    "seconds": 9.8
+  },
+  {
+    "id": "t19",
+    "split": "test",
+    "question": "How much notice do I need to give to cancel my policy?",
+    "gold_verdict": "Information",
+    "gold_pages": [
+      35
+    ],
+    "hit_pages": [
+      29,
+      35,
+      38,
+      41
+    ],
+    "context_pages": [
+      29,
+      35,
+      36,
+      38,
+      41
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "pred_verdict": "Information",
+    "verdict_ok": true,
+    "direction_ok": true,
+    "grounded": true,
+    "retried": false,
+    "evidence_ok": true,
+    "strict_ok": true,
+    "quote": "The policy holder may cancel his/her policy at any time during the Note: We will term, by giving 7 days’ notice in writing.",
+    "quote_pages": [
+      35
+    ],
+    "explanation": "The policy specifies the notice period required to cancel the policy.",
+    "issues": [],
+    "seconds": 6.7
+  },
+  {
+    "id": "t20",
+    "split": "test",
+    "question": "Can I choose co-payment and the annual deductible together?",
+    "gold_verdict": "Information",
+    "gold_pages": [
+      17,
+      18
+    ],
+    "hit_pages": [
+      17,
+      18,
+      19,
+      20
+    ],
+    "context_pages": [
+      17,
+      18,
+      19,
+      20
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "pred_verdict": "Not covered",
+    "verdict_ok": false,
+    "direction_ok": false,
+    "grounded": false,
+    "retried": true,
+    "evidence_ok": false,
+    "strict_ok": false,
+    "quote": "",
+    "quote_pages": [],
+    "explanation": "The policy explicitly states that Co-Payment and Annual Aggregate Deductible cannot be opted together.",
+    "issues": [
+      "'Not covered' is a coverage verdict but this is a factual question: use Information"
+    ],
+    "seconds": 10.5
+  },
+  {
+    "id": "t21",
+    "split": "test",
+    "question": "Which variants can opt for Modern Treatments+?",
+    "gold_verdict": "Information",
+    "gold_pages": [
+      31
+    ],
+    "hit_pages": [
+      6,
+      18,
+      31,
+      33,
+      34,
+      45
+    ],
+    "context_pages": [
+      6,
+      18,
+      31,
+      33,
+      34,
+      45
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "pred_verdict": "Information",
+    "verdict_ok": true,
+    "direction_ok": true,
+    "grounded": true,
+    "retried": false,
+    "evidence_ok": true,
+    "strict_ok": true,
+    "quote": "This benefit can only be opted for Classic & Select Variants",
+    "quote_pages": [
+      31
+    ],
+    "explanation": "The excerpt directly states which variants can opt for Modern Treatments+.",
+    "issues": [],
+    "seconds": 6.2
+  },
+  {
+    "id": "t22",
+    "split": "test",
+    "question": "What is the insurer's solvency ratio?",
+    "gold_verdict": "Not addressed",
+    "gold_pages": [],
+    "hit_pages": [
+      1,
+      2,
+      5,
+      37,
+      39,
+      40
+    ],
+    "context_pages": [
+      1,
+      2,
+      5,
+      37,
+      39,
+      40
+    ],
+    "retrieval_hit": null,
+    "context_hit": null,
+    "clause_hit": null,
+    "clause_context_hit": null,
+    "pred_verdict": "Not addressed",
+    "verdict_ok": true,
+    "direction_ok": true,
+    "grounded": true,
+    "retried": false,
+    "evidence_ok": null,
+    "strict_ok": true,
+    "quote": "",
+    "quote_pages": [],
+    "explanation": "The excerpts do not contain any information about the insurer's solvency ratio.",
+    "issues": [],
+    "seconds": 6.7
+  },
+  {
+    "id": "t23",
+    "split": "test",
+    "question": "Which hospitals in Pune are on the cashless network?",
+    "gold_verdict": "Not addressed",
+    "gold_pages": [],
+    "hit_pages": [
+      19,
+      20,
+      28,
+      43,
+      53
+    ],
+    "context_pages": [
+      19,
+      20,
+      28,
+      43,
+      53
+    ],
+    "retrieval_hit": null,
+    "context_hit": null,
+    "clause_hit": null,
+    "clause_context_hit": null,
+    "pred_verdict": "Not addressed",
+    "verdict_ok": true,
+    "direction_ok": true,
+    "grounded": true,
+    "retried": false,
+    "evidence_ok": null,
+    "strict_ok": true,
+    "quote": "",
+    "quote_pages": [],
+    "explanation": "The excerpts do not provide a specific list of hospitals in Pune that are on the cashless network.",
+    "issues": [],
+    "seconds": 6.2
+  },
+  {
+    "id": "t24",
+    "split": "test",
+    "question": "What was the company's profit last year?",
+    "gold_verdict": "Not addressed",
+    "gold_pages": [],
+    "hit_pages": [
+      4,
+      5,
+      18,
+      19,
+      37,
+      49
+    ],
+    "context_pages": [
+      4,
+      5,
+      18,
+      19,
+      37,
+      49
+    ],
+    "retrieval_hit": null,
+    "context_hit": null,
+    "clause_hit": null,
+    "clause_context_hit": null,
+    "pred_verdict": "Not addressed",
+    "verdict_ok": true,
+    "direction_ok": true,
+    "grounded": true,
+    "retried": false,
+    "evidence_ok": null,
+    "strict_ok": true,
+    "quote": "",
+    "quote_pages": [],
+    "explanation": "The excerpts do not contain any information about the company's profit last year.",
+    "issues": [],
+    "seconds": 5.7
+  }
+]

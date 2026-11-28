@@ -1,0 +1,874 @@
+[
+  {
+    "id": "d01",
+    "split": "dev",
+    "question": "Is dental treatment covered?",
+    "gold_verdict": "Conditional",
+    "gold_pages": [
+      34,
+      21
+    ],
+    "hit_pages": [
+      2,
+      21,
+      32,
+      34
+    ],
+    "context_pages": [
+      2,
+      21,
+      31,
+      32,
+      34
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "seconds": 0.2
+  },
+  {
+    "id": "d02",
+    "split": "dev",
+    "question": "waiting period for pre-existing diseases",
+    "gold_verdict": "Information",
+    "gold_pages": [
+      31
+    ],
+    "hit_pages": [
+      18,
+      31,
+      34
+    ],
+    "context_pages": [
+      18,
+      31,
+      32,
+      34
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "seconds": 0.0
+  },
+  {
+    "id": "d03",
+    "split": "dev",
+    "question": "how long is the free look period",
+    "gold_verdict": "Information",
+    "gold_pages": [
+      35
+    ],
+    "hit_pages": [
+      2,
+      12,
+      31,
+      35,
+      36
+    ],
+    "context_pages": [
+      2,
+      12,
+      31,
+      35,
+      36
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "seconds": 0.0
+  },
+  {
+    "id": "d04",
+    "split": "dev",
+    "question": "documents needed to submit a claim",
+    "gold_verdict": "Information",
+    "gold_pages": [
+      42,
+      43
+    ],
+    "hit_pages": [
+      39,
+      40,
+      42,
+      43
+    ],
+    "context_pages": [
+      39,
+      40,
+      42,
+      43
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "seconds": 0.0
+  },
+  {
+    "id": "d05",
+    "split": "dev",
+    "question": "Is air ambulance covered?",
+    "gold_verdict": "Conditional",
+    "gold_pages": [
+      6,
+      31
+    ],
+    "hit_pages": [
+      6,
+      26,
+      28,
+      31,
+      48
+    ],
+    "context_pages": [
+      6,
+      26,
+      28,
+      31,
+      48
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "seconds": 0.0
+  },
+  {
+    "id": "d06",
+    "split": "dev",
+    "question": "What is the claim settlement ratio of the company?",
+    "gold_verdict": "Not addressed",
+    "gold_pages": [],
+    "hit_pages": [
+      39,
+      40,
+      41
+    ],
+    "context_pages": [
+      39,
+      40,
+      41
+    ],
+    "retrieval_hit": null,
+    "context_hit": null,
+    "clause_hit": null,
+    "clause_context_hit": null,
+    "seconds": 0.0
+  },
+  {
+    "id": "d07",
+    "split": "dev",
+    "question": "Will they pay if I'm hospitalized after a car accident?",
+    "gold_verdict": "Covered",
+    "gold_pages": [
+      6,
+      32
+    ],
+    "hit_pages": [
+      6,
+      7,
+      14,
+      27
+    ],
+    "context_pages": [
+      6,
+      7,
+      14,
+      27
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "seconds": 0.0
+  },
+  {
+    "id": "d08",
+    "split": "dev",
+    "question": "is maternity covered?",
+    "gold_verdict": "Not covered",
+    "gold_pages": [
+      34,
+      21
+    ],
+    "hit_pages": [
+      21,
+      31,
+      32,
+      34,
+      47
+    ],
+    "context_pages": [
+      21,
+      31,
+      32,
+      33,
+      34,
+      47
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "seconds": 0.0
+  },
+  {
+    "id": "t01",
+    "split": "test",
+    "question": "Does the policy pay for treatment of alcohol addiction?",
+    "gold_verdict": "Not covered",
+    "gold_pages": [
+      33
+    ],
+    "hit_pages": [
+      7,
+      14,
+      28,
+      43,
+      45
+    ],
+    "context_pages": [
+      7,
+      14,
+      28,
+      43,
+      45
+    ],
+    "retrieval_hit": false,
+    "context_hit": false,
+    "clause_hit": false,
+    "clause_context_hit": false,
+    "seconds": 0.0
+  },
+  {
+    "id": "t02",
+    "split": "test",
+    "question": "I'm a professional rock climber. Will an injury from climbing be reimbursed?",
+    "gold_verdict": "Not covered",
+    "gold_pages": [
+      33
+    ],
+    "hit_pages": [
+      16,
+      17,
+      33,
+      43,
+      54
+    ],
+    "context_pages": [
+      16,
+      17,
+      33,
+      43,
+      54
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "seconds": 0.0
+  },
+  {
+    "id": "t03",
+    "split": "test",
+    "question": "is a stay at a nature cure clinic or spa covered",
+    "gold_verdict": "Not covered",
+    "gold_pages": [
+      33
+    ],
+    "hit_pages": [
+      1,
+      21,
+      32,
+      33,
+      45
+    ],
+    "context_pages": [
+      1,
+      21,
+      32,
+      33,
+      34,
+      45
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "seconds": 0.0
+  },
+  {
+    "id": "t04",
+    "split": "test",
+    "question": "Will they pay if I'm admitted just for an MRI and tests?",
+    "gold_verdict": "Not covered",
+    "gold_pages": [
+      6,
+      32
+    ],
+    "hit_pages": [
+      6,
+      7,
+      17,
+      27,
+      43
+    ],
+    "context_pages": [
+      6,
+      7,
+      17,
+      27,
+      43
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "seconds": 0.0
+  },
+  {
+    "id": "t05",
+    "split": "test",
+    "question": "Are BP monitors and pulse oximeters for home use covered?",
+    "gold_verdict": "Not covered",
+    "gold_pages": [
+      7
+    ],
+    "hit_pages": [
+      7,
+      22,
+      25,
+      29,
+      35
+    ],
+    "context_pages": [
+      7,
+      22,
+      25,
+      29,
+      35
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "seconds": 0.0
+  },
+  {
+    "id": "t06",
+    "split": "test",
+    "question": "Is life support for a brain dead patient covered?",
+    "gold_verdict": "Not covered",
+    "gold_pages": [
+      35
+    ],
+    "hit_pages": [
+      22,
+      28,
+      35,
+      45,
+      63
+    ],
+    "context_pages": [
+      22,
+      28,
+      35,
+      45,
+      63
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "seconds": 0.0
+  },
+  {
+    "id": "t07",
+    "split": "test",
+    "question": "Is gestational surrogacy covered?",
+    "gold_verdict": "Not covered",
+    "gold_pages": [
+      34
+    ],
+    "hit_pages": [
+      21,
+      31,
+      33,
+      47
+    ],
+    "context_pages": [
+      21,
+      31,
+      32,
+      33,
+      34,
+      47
+    ],
+    "retrieval_hit": false,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "seconds": 0.0
+  },
+  {
+    "id": "t08",
+    "split": "test",
+    "question": "Is cataract surgery covered in the first year?",
+    "gold_verdict": "Conditional",
+    "gold_pages": [
+      31,
+      32
+    ],
+    "hit_pages": [
+      21,
+      24,
+      31,
+      33
+    ],
+    "context_pages": [
+      21,
+      24,
+      31,
+      32,
+      33
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "seconds": 0.0
+  },
+  {
+    "id": "t09",
+    "split": "test",
+    "question": "Are illnesses covered in the first 30 days after buying the policy?",
+    "gold_verdict": "Conditional",
+    "gold_pages": [
+      32
+    ],
+    "hit_pages": [
+      25,
+      26,
+      28,
+      31
+    ],
+    "context_pages": [
+      25,
+      26,
+      28,
+      31,
+      32
+    ],
+    "retrieval_hit": false,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "seconds": 0.0
+  },
+  {
+    "id": "t10",
+    "split": "test",
+    "question": "Is cosmetic surgery covered?",
+    "gold_verdict": "Conditional",
+    "gold_pages": [
+      33
+    ],
+    "hit_pages": [
+      21,
+      31,
+      32,
+      33
+    ],
+    "context_pages": [
+      21,
+      31,
+      32,
+      33
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "seconds": 0.0
+  },
+  {
+    "id": "t11",
+    "split": "test",
+    "question": "Does the policy cover weight loss surgery for obesity?",
+    "gold_verdict": "Conditional",
+    "gold_pages": [
+      33
+    ],
+    "hit_pages": [
+      21,
+      32,
+      33,
+      60
+    ],
+    "context_pages": [
+      21,
+      32,
+      33,
+      60
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "seconds": 0.0
+  },
+  {
+    "id": "t12",
+    "split": "test",
+    "question": "Is treatment at home covered instead of the hospital?",
+    "gold_verdict": "Conditional",
+    "gold_pages": [
+      7
+    ],
+    "hit_pages": [
+      2,
+      7,
+      19,
+      25,
+      32
+    ],
+    "context_pages": [
+      2,
+      7,
+      19,
+      25,
+      32
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "seconds": 0.0
+  },
+  {
+    "id": "t13",
+    "split": "test",
+    "question": "Does the policy cover robotic surgery?",
+    "gold_verdict": "Covered",
+    "gold_pages": [
+      6
+    ],
+    "hit_pages": [
+      5,
+      6,
+      21,
+      32,
+      33
+    ],
+    "context_pages": [
+      5,
+      6,
+      21,
+      32,
+      33
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "seconds": 0.0
+  },
+  {
+    "id": "t14",
+    "split": "test",
+    "question": "Is road ambulance covered?",
+    "gold_verdict": "Covered",
+    "gold_pages": [
+      6
+    ],
+    "hit_pages": [
+      6,
+      28,
+      31,
+      48,
+      49
+    ],
+    "context_pages": [
+      6,
+      28,
+      31,
+      48,
+      49
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "seconds": 0.0
+  },
+  {
+    "id": "t15",
+    "split": "test",
+    "question": "Does the policy pay the donor's expenses if I need an organ transplant?",
+    "gold_verdict": "Covered",
+    "gold_pages": [
+      7
+    ],
+    "hit_pages": [
+      7,
+      9,
+      17,
+      27,
+      46
+    ],
+    "context_pages": [
+      7,
+      9,
+      17,
+      27,
+      46
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "seconds": 0.0
+  },
+  {
+    "id": "t16",
+    "split": "test",
+    "question": "Is AYUSH treatment covered?",
+    "gold_verdict": "Covered",
+    "gold_pages": [
+      1,
+      6
+    ],
+    "hit_pages": [
+      1,
+      6,
+      31,
+      32
+    ],
+    "context_pages": [
+      1,
+      6,
+      31,
+      32
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "seconds": 0.0
+  },
+  {
+    "id": "t17",
+    "split": "test",
+    "question": "What is the pre-hospitalization period?",
+    "gold_verdict": "Information",
+    "gold_pages": [
+      7
+    ],
+    "hit_pages": [
+      2,
+      4,
+      5,
+      7
+    ],
+    "context_pages": [
+      2,
+      4,
+      5,
+      7
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "seconds": 0.0
+  },
+  {
+    "id": "t18",
+    "split": "test",
+    "question": "How long is the grace period for renewal?",
+    "gold_verdict": "Information",
+    "gold_pages": [
+      36
+    ],
+    "hit_pages": [
+      11,
+      12,
+      13,
+      36,
+      37
+    ],
+    "context_pages": [
+      11,
+      12,
+      13,
+      35,
+      36,
+      37,
+      38
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "seconds": 0.0
+  },
+  {
+    "id": "t19",
+    "split": "test",
+    "question": "How much notice do I need to give to cancel my policy?",
+    "gold_verdict": "Information",
+    "gold_pages": [
+      35
+    ],
+    "hit_pages": [
+      26,
+      29,
+      35,
+      38
+    ],
+    "context_pages": [
+      26,
+      29,
+      35,
+      36,
+      38
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "seconds": 0.0
+  },
+  {
+    "id": "t20",
+    "split": "test",
+    "question": "Can I choose co-payment and the annual deductible together?",
+    "gold_verdict": "Information",
+    "gold_pages": [
+      17,
+      18
+    ],
+    "hit_pages": [
+      17,
+      18,
+      19,
+      43
+    ],
+    "context_pages": [
+      17,
+      18,
+      19,
+      43
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "seconds": 0.0
+  },
+  {
+    "id": "t21",
+    "split": "test",
+    "question": "Which variants can opt for Modern Treatments+?",
+    "gold_verdict": "Information",
+    "gold_pages": [
+      31
+    ],
+    "hit_pages": [
+      6,
+      21,
+      31,
+      33,
+      45
+    ],
+    "context_pages": [
+      6,
+      21,
+      31,
+      33,
+      45
+    ],
+    "retrieval_hit": true,
+    "context_hit": true,
+    "clause_hit": true,
+    "clause_context_hit": true,
+    "seconds": 0.0
+  },
+  {
+    "id": "t22",
+    "split": "test",
+    "question": "What is the insurer's solvency ratio?",
+    "gold_verdict": "Not addressed",
+    "gold_pages": [],
+    "hit_pages": [
+      1,
+      5,
+      37,
+      39,
+      40
+    ],
+    "context_pages": [
+      1,
+      5,
+      37,
+      39,
+      40
+    ],
+    "retrieval_hit": null,
+    "context_hit": null,
+    "clause_hit": null,
+    "clause_context_hit": null,
+    "seconds": 0.0
+  },
+  {
+    "id": "t23",
+    "split": "test",
+    "question": "Which hospitals in Pune are on the cashless network?",
+    "gold_verdict": "Not addressed",
+    "gold_pages": [],
+    "hit_pages": [
+      1,
+      19,
+      43,
+      53
+    ],
+    "context_pages": [
+      1,
+      19,
+      43,
+      53
+    ],
+    "retrieval_hit": null,
+    "context_hit": null,
+    "clause_hit": null,
+    "clause_context_hit": null,
+    "seconds": 0.0
+  },
+  {
+    "id": "t24",
+    "split": "test",
+    "question": "What was the company's profit last year?",
+    "gold_verdict": "Not addressed",
+    "gold_pages": [],
+    "hit_pages": [
+      4,
+      5,
+      18,
+      49
+    ],
+    "context_pages": [
+      4,
+      5,
+      18,
+      49
+    ],
+    "retrieval_hit": null,
+    "context_hit": null,
+    "clause_hit": null,
+    "clause_context_hit": null,
+    "seconds": 0.0
+  }
+]
