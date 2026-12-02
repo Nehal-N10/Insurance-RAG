@@ -172,6 +172,6 @@ insurance-rag/
 ├── eval/
 │   ├── gold.json  run_eval.py  rank_debug.py
 │   └── results_*.json          # saved evaluation runs
-├── requirements.txt
+├── requirements-lock.txt
 └── README.md
 ```
